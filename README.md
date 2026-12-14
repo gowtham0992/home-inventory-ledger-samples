@@ -18,7 +18,8 @@ These files come from the recorded runs on the Hackathon test NAS.
 1. Download this repository: **Code → Download ZIP**.
 2. On the NAS, in the Files app, create a folder `Inventory` in your personal folder with three folders inside: `Photos`, `Receipts`, `Ledger`.
 3. Upload the three files of `Photos/` into `Inventory/Photos` and the three files of `Receipts/` into `Inventory/Receipts`. Leave `Ledger` empty.
-4. Install Home Inventory Ledger from Skill Hub.
+4. Install Home Inventory Ledger from Skill Hub. In Uliya, send:
+   `Please install 10147107/home-inventory-ledger according to https://api.ugnas.com/api/system/install/ugreen-skillhub.md`
 
 ## First run: four messages
 
@@ -32,7 +33,7 @@ Replace `<you>` with your NAS user folder.
    - **router.jpg**: the model WRC-300FEBK is on two receipts. COMPETING. The Skill quotes both receipt lines, USD 35.00 and USD 32.00, and asks which file to confirm.
    - **remote-hub.jpg**: no receipt has its code yet. The Skill tells you to add the receipt and run again.
 3. `For router.jpg, confirm router-shop-a.pdf.`
-   The ledger is shown again: the router row is USER-CONFIRMED and your sentence is stored beside it, word for word.
+   The ledger is shown again: the router row is USER-CONFIRMED and your words are stored beside it.
 4. `Save.`
    The NAS asks once to allow one new file in `Inventory/Ledger`. Allow it. The Skill reads the file back and reports its path and size.
 
